@@ -1,0 +1,55 @@
+appId: com.k1.seguranca
+name: "Vigilante LAB — inicia turno, escreve no livro, encerra turno"
+tags: [logado]
+---
+- runFlow: ../comum/login-vigilante.yaml
+- runFlow:
+    when: { visible: ".*Turno ativo.*" }
+    commands:
+      - runFlow:
+          file: ../comum/tocar.yaml
+          env: { ALVO: ".*Encerrar turno.*" }
+      - tapOn: "Encerrar turno"
+- runFlow:
+    file: ../comum/tocar.yaml
+    env: { ALVO: "Iniciar Turno" }
+# o Android pode abrir telas de permissão (bateria, sobrepor apps): volta para o K1
+- waitForAnimationToEnd: { timeout: 8000 }
+- runFlow:
+    when: { notVisible: ".*Turno ativo.*" }
+    commands:
+      - pressKey: Back
+      - waitForAnimationToEnd: { timeout: 5000 }
+- runFlow:
+    when: { notVisible: ".*Turno ativo.*" }
+    commands:
+      - pressKey: Back
+      - waitForAnimationToEnd: { timeout: 5000 }
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: ".*Turno ativo.*" }
+- tapOn: "Livro"
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: "Novo registro no livro" }
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: "O que aconteceu\\? Quem\\? Onde\\? Que providência foi tomada\\?" }
+- tapOn: "O que aconteceu\\? Quem\\? Onde\\? Que providência foi tomada\\?"
+- inputText: "TESTE AUTOMATICO K1 LAB - ronda sem alteracoes"
+- hideKeyboard:
+    optional: true
+- runFlow:
+    file: ../comum/tocar.yaml
+    env: { ALVO: "Registrar no livro" }
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: ".*TESTE AUTOMATICO K1 LAB.*" }
+- tapOn: "Início"
+- runFlow:
+    file: ../comum/tocar.yaml
+    env: { ALVO: ".*Encerrar turno.*" }
+- tapOn: "Encerrar turno"
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: "Turno não iniciado" }

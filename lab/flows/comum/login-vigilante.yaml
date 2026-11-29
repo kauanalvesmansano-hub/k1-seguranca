@@ -1,0 +1,28 @@
+appId: com.k1.seguranca
+# Entra como o Vigilante LAB (matrícula/PIN vêm dos segredos do GitHub)
+---
+- runFlow: abrir.yaml
+- runFlow:
+    file: tocar-inicio.yaml
+    env: { BOTAO: "SOU FUNCIONÁRIO" }
+- runFlow:
+    file: ver.yaml
+    env: { TEXTO: "MATRÍCULA" }
+- tapOn: "MATRÍCULA"
+- inputText: ${LAB_MATRICULA}
+- pressKey: Tab
+- inputText: ${LAB_PIN}
+- hideKeyboard:
+    optional: true
+- runFlow:
+    file: tocar.yaml
+    env: { ALVO: "ENTRAR" }
+- runFlow:
+    when: { visible: "LI E ACEITO" }
+    commands:
+      - runFlow:
+          file: tocar.yaml
+          env: { ALVO: "LI E ACEITO" }
+- extendedWaitUntil:
+    visible: "Início"
+    timeout: 90000

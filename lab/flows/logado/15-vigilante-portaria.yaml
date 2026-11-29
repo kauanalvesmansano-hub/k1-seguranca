@@ -1,0 +1,33 @@
+appId: com.k1.seguranca
+name: "Vigilante LAB — portaria: entrada e saída de visitante"
+tags: [logado]
+---
+- runFlow: ../comum/login-vigilante.yaml
+- tapOn: "Portaria"
+- runFlow:
+    file: ../comum/tocar.yaml
+    env: { ALVO: "Registrar entrada" }
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: "Nome do visitante \\*" }
+- tapOn: "Nome do visitante \\*"
+- inputText: "VISITANTE LAB"
+- tapOn: "Vai para \\(apto, sala, setor\\)"
+- inputText: "SALA LAB"
+- hideKeyboard:
+    optional: true
+- runFlow:
+    file: ../comum/tocar.yaml
+    env: { ALVO: "Registrar entrada" }
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: ".*Dentro agora.*" }
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: "VISITANTE LAB" }
+- runFlow:
+    file: ../comum/tocar.yaml
+    env: { ALVO: "SAIU" }
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: ".*Já saíram.*" }

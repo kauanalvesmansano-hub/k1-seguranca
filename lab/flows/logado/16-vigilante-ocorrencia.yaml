@@ -1,0 +1,20 @@
+appId: com.k1.seguranca
+name: "Vigilante LAB — registra ocorrência e ela aparece na lista"
+tags: [logado]
+---
+- runFlow: ../comum/login-vigilante.yaml
+- tapOn: "Ocorrências"
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: "Nova ocorrência" }
+- tapOn: "O que aconteceu\\? Onde\\? Quem estava envolvido\\?"
+- inputText: "TESTE AUTOMATICO K1 LAB - portao aberto encontrado e fechado"
+- hideKeyboard:
+    optional: true
+- runFlow:
+    file: ../comum/tocar.yaml
+    env: { ALVO: "Registrar ocorrência" }
+- waitForAnimationToEnd: { timeout: 10000 }
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: ".*TESTE AUTOMATICO K1 LAB - portao.*" }
