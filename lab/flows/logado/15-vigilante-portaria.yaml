@@ -30,6 +30,12 @@ tags: [logado]
 - runFlow:
     file: ../comum/tocar.yaml
     env: { ALVO: "SAIU" }
+# confirmação "Registrar saída — ... saiu agora?"
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: ".*saiu agora\\?" }
+- tapOn: "Saiu"
+- waitForAnimationToEnd: { timeout: 8000 }
 - runFlow:
     file: ../comum/ver.yaml
     env: { TEXTO: ".*Já saíram.*" }
