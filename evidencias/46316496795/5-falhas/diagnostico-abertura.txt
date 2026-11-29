@@ -1,0 +1,18 @@
+--- 10s
+  mCurrentFocus=Window{2809507 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{10bf58a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t11}
+text="Pixel Launcher isn't responding"
+text="Close app"
+text="Wait"
+--- 30s
+  mCurrentFocus=Window{2809507 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{10bf58a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t11}
+text="Pixel Launcher isn't responding"
+text="Close app"
+text="Wait"
+--- 60s
+  mCurrentFocus=Window{2809507 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{10bf58a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t11}
+text="Pixel Launcher isn't responding"
+text="Close app"
+text="Wait"
