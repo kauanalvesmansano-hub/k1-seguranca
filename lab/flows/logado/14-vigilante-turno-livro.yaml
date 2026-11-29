@@ -3,12 +3,11 @@ name: "Vigilante LAB — inicia turno, escreve no livro, encerra turno"
 tags: [logado]
 ---
 - runFlow: ../comum/login-vigilante.yaml
+# se ficou um turno aberto de outro teste, encerra antes
 - runFlow:
-    when: { visible: ".*Turno ativo.*" }
+    when: { visible: "Encerrar Turno" }
     commands:
-      - runFlow:
-          file: ../comum/tocar.yaml
-          env: { ALVO: ".*Encerrar turno.*" }
+      - tapOn: "Encerrar Turno"
       - tapOn: "Encerrar turno"
 - runFlow:
     file: ../comum/tocar.yaml
@@ -16,18 +15,18 @@ tags: [logado]
 # o Android pode abrir telas de permissão (bateria, sobrepor apps): volta para o K1
 - waitForAnimationToEnd: { timeout: 8000 }
 - runFlow:
-    when: { notVisible: ".*Turno ativo.*" }
+    when: { notVisible: "Início" }
     commands:
       - pressKey: Back
       - waitForAnimationToEnd: { timeout: 5000 }
 - runFlow:
-    when: { notVisible: ".*Turno ativo.*" }
+    when: { notVisible: "Início" }
     commands:
       - pressKey: Back
       - waitForAnimationToEnd: { timeout: 5000 }
 - runFlow:
     file: ../comum/ver.yaml
-    env: { TEXTO: ".*Turno ativo.*" }
+    env: { TEXTO: "Encerrar Turno" }
 - tapOn: "Livro"
 - runFlow:
     file: ../comum/ver.yaml
@@ -35,6 +34,7 @@ tags: [logado]
 - runFlow:
     file: ../comum/ver.yaml
     env: { TEXTO: "O que aconteceu\\? Quem\\? Onde\\? Que providência foi tomada\\?" }
+- tapOn: "Ronda realizada"
 - tapOn: "O que aconteceu\\? Quem\\? Onde\\? Que providência foi tomada\\?"
 - inputText: "TESTE AUTOMATICO K1 LAB - ronda sem alteracoes"
 - hideKeyboard:
@@ -48,7 +48,7 @@ tags: [logado]
 - tapOn: "Início"
 - runFlow:
     file: ../comum/tocar.yaml
-    env: { ALVO: ".*Encerrar turno.*" }
+    env: { ALVO: "Encerrar Turno" }
 - tapOn: "Encerrar turno"
 - runFlow:
     file: ../comum/ver.yaml

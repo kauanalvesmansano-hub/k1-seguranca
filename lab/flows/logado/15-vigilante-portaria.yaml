@@ -3,6 +3,19 @@ name: "Vigilante LAB — portaria: entrada e saída de visitante"
 tags: [logado]
 ---
 - runFlow: ../comum/login-vigilante.yaml
+# a portaria só funciona com turno iniciado (regra do servidor)
+- runFlow:
+    when: { notVisible: "Encerrar Turno" }
+    commands:
+      - runFlow:
+          file: ../comum/tocar.yaml
+          env: { ALVO: "Iniciar Turno" }
+      - waitForAnimationToEnd: { timeout: 8000 }
+      - runFlow:
+          when: { notVisible: "Início" }
+          commands:
+            - pressKey: Back
+            - waitForAnimationToEnd: { timeout: 5000 }
 - tapOn: "Portaria"
 - runFlow:
     file: ../comum/tocar.yaml
@@ -31,3 +44,11 @@ tags: [logado]
 - runFlow:
     file: ../comum/ver.yaml
     env: { TEXTO: ".*Já saíram.*" }
+- tapOn: "Início"
+- runFlow:
+    file: ../comum/tocar.yaml
+    env: { ALVO: "Encerrar Turno" }
+- tapOn: "Encerrar turno"
+- runFlow:
+    file: ../comum/ver.yaml
+    env: { TEXTO: "Turno não iniciado" }
