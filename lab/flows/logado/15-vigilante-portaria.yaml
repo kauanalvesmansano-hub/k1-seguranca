@@ -4,18 +4,7 @@ tags: [logado]
 ---
 - runFlow: ../comum/login-vigilante.yaml
 # a portaria só funciona com turno iniciado (regra do servidor)
-- runFlow:
-    when: { notVisible: "Encerrar Turno" }
-    commands:
-      - runFlow:
-          file: ../comum/tocar.yaml
-          env: { ALVO: "Iniciar Turno" }
-      - waitForAnimationToEnd: { timeout: 8000 }
-      - runFlow:
-          when: { notVisible: "Início" }
-          commands:
-            - pressKey: Back
-            - waitForAnimationToEnd: { timeout: 5000 }
+- runFlow: ../comum/turno-iniciar.yaml
 - tapOn: "Portaria"
 - runFlow:
     file: ../comum/tocar.yaml

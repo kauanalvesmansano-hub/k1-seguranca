@@ -1,0 +1,22 @@
+appId: com.k1.seguranca
+# Inicia o turno; se o Android abrir uma tela de permissão (bateria, sobrepor apps), volta para o K1
+---
+- runFlow: turno-zerar.yaml
+- runFlow:
+    file: tocar.yaml
+    env: { ALVO: "Iniciar Turno" }
+- waitForAnimationToEnd: { timeout: 8000 }
+- runFlow:
+    when: { notVisible: "Início" }
+    commands:
+      - pressKey: Back
+      - waitForAnimationToEnd: { timeout: 5000 }
+- runFlow:
+    when: { notVisible: "Início" }
+    commands:
+      - pressKey: Back
+      - waitForAnimationToEnd: { timeout: 5000 }
+- scrollUntilVisible:
+    element: "Encerrar Turno"
+    direction: DOWN
+    timeout: 20000

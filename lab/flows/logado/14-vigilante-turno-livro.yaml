@@ -3,30 +3,7 @@ name: "Vigilante LAB — inicia turno, escreve no livro, encerra turno"
 tags: [logado]
 ---
 - runFlow: ../comum/login-vigilante.yaml
-# se ficou um turno aberto de outro teste, encerra antes
-- runFlow:
-    when: { visible: "Encerrar Turno" }
-    commands:
-      - tapOn: "Encerrar Turno"
-      - tapOn: "Encerrar turno"
-- runFlow:
-    file: ../comum/tocar.yaml
-    env: { ALVO: "Iniciar Turno" }
-# o Android pode abrir telas de permissão (bateria, sobrepor apps): volta para o K1
-- waitForAnimationToEnd: { timeout: 8000 }
-- runFlow:
-    when: { notVisible: "Início" }
-    commands:
-      - pressKey: Back
-      - waitForAnimationToEnd: { timeout: 5000 }
-- runFlow:
-    when: { notVisible: "Início" }
-    commands:
-      - pressKey: Back
-      - waitForAnimationToEnd: { timeout: 5000 }
-- runFlow:
-    file: ../comum/ver.yaml
-    env: { TEXTO: "Encerrar Turno" }
+- runFlow: ../comum/turno-iniciar.yaml
 - tapOn: "Livro"
 - runFlow:
     file: ../comum/ver.yaml

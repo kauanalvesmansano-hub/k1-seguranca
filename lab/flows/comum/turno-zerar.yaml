@@ -1,0 +1,19 @@
+appId: com.k1.seguranca
+# Garante que o turno do Vigilante LAB começa ENCERRADO (rola até o botão; ele fica no fim da tela)
+---
+- scrollUntilVisible:
+    element: "Encerrar Turno"
+    direction: DOWN
+    timeout: 8000
+    optional: true
+- runFlow:
+    when: { visible: "Encerrar Turno" }
+    commands:
+      - tapOn: "Encerrar Turno"
+      - tapOn: "Encerrar turno"
+      - waitForAnimationToEnd: { timeout: 5000 }
+- scrollUntilVisible:
+    element: "Turno não iniciado"
+    direction: UP
+    timeout: 8000
+    optional: true
