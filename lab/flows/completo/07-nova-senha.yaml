@@ -21,7 +21,8 @@ tags: [completo, senha]
     direction: UP
 - tapOn: "E-MAIL"
 - inputText: "lab-inexistente@k1lab.test"
-- tapOn: "CÓDIGO DO E-MAIL"
+# o teclado cobre o campo do código no Pixel 6: vai com TAB
+- pressKey: Tab
 - inputText: "000000"
 - pressKey: Tab
 - inputText: "LabTeste123"
