@@ -6,6 +6,14 @@ appId: com.k1.seguranca
       all: allow
 - waitForAnimationToEnd:
     timeout: 15000
+# o emulador às vezes mostra "Pixel Launcher isn't responding" (problema do Android virtual, não do K1): fecha o aviso
+- runFlow:
+    when: { visible: ".*isn't responding.*" }
+    commands:
+      - tapOn: "Wait"
+      - launchApp:
+          clearState: false
+          stopApp: false
 # em celular pequeno a foto do topo empurra o título para baixo da dobra: rola até ele
 - scrollUntilVisible:
     element: "COMO VOCÊ VAI ACESSAR?"

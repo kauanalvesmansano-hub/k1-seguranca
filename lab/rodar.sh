@@ -9,6 +9,10 @@ echo "{\"celular\":\"$NOME\",\"api\":$API}" > "$OUT/celular.json"
 adb shell getprop ro.build.version.release > "$OUT/android.txt" 2>/dev/null
 adb shell wm size > "$OUT/tela.txt" 2>/dev/null; adb shell wm density >> "$OUT/tela.txt" 2>/dev/null
 
+# 0) emulador recém-ligado: espera o sistema assentar e fecha avisos de "não está respondendo" do próprio Android
+sleep 20; adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1
+adb shell settings put global window_animation_scale 0 >/dev/null 2>&1
+
 # 1) instala (tenta de novo desinstalando se falhar)
 inst() { timeout 240 adb install -r -g K1-Seguranca.apk 2>&1 | tail -2; }
 r=$(inst); echo "$r" > "$OUT/instalacao.txt"
