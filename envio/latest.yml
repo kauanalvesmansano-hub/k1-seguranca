@@ -1,8 +1,8 @@
-version: 1.1.43
+version: 1.1.44
 files:
   - url: K1-Seguranca-PC-Instalador.exe
-    sha512: 9qz34yh1MNGvGdOcYBTGdeb6K5m2Crq1eO996c9tM4XJIJFxANdKroASf1N3QWajMHzjv1CmKK97EA+nB3lz/w==
-    size: 82425144
+    sha512: s3ZmQErloTgI0BpAS3cE0q9CAm9GqhgQQDK2jzUOkIm/u4Ssky4rDCCHDQCMgKLA9euHwwzefqwWelqooXoMAQ==
+    size: 82425718
 path: K1-Seguranca-PC-Instalador.exe
-sha512: 9qz34yh1MNGvGdOcYBTGdeb6K5m2Crq1eO996c9tM4XJIJFxANdKroASf1N3QWajMHzjv1CmKK97EA+nB3lz/w==
-releaseDate: '2026-12-09T18:23:31.730Z'
+sha512: s3ZmQErloTgI0BpAS3cE0q9CAm9GqhgQQDK2jzUOkIm/u4Ssky4rDCCHDQCMgKLA9euHwwzefqwWelqooXoMAQ==
+releaseDate: '2026-12-09T20:05:47.794Z'
