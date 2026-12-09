@@ -1,11 +1,11 @@
 # K1 LAB — relatório
 
-- Quando: 09/12/2026 21:44 UTC
-- APK testado: **teste-102**
+- Quando: 09/12/2026 23:09 UTC
+- APK testado: **teste-103**
 - Modo: completo
-- Execução: https://github.com/kauanalvesmansano-hub/k1-seguranca/actions/runs/48407784977
+- Execução: https://github.com/kauanalvesmansano-hub/k1-seguranca/actions/runs/48423137407
 
-**Celulares usados: 5 · testes: 38 · passaram: 37 · falharam: 1 · crashes: 0**
+**Celulares usados: 5 · testes: 38 · passaram: 36 · falharam: 2 · crashes: 0**
 
 | Celular | Android | Tela | Testes | Falhas | Crashes | Erros no log | Vazamento no log |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 2-padrao | 13 | Physical size: 1080x2400 · Physical density: 420 | 13 | 1 | 0 | 0 | 0 |
 | 3-tela-grande | 14 | Physical size: 2560x1800 · Physical density: 320 | 8 | 0 | 0 | 0 | 0 |
 | 4-rede-instavel | 13 | Physical size: 1080x2340 · Physical density: 440 | 4 | 0 | 0 | 0 | 0 |
-| 5-falhas | 12 | Physical size: 1080x2280 · Physical density: 440 | 5 | 0 | 0 | 0 | 0 |
+| 5-falhas | 12 | Physical size: 1080x2280 · Physical density: 440 | 5 | 1 | 0 | 0 | 0 |
 
 ## Por teste
 
@@ -24,7 +24,7 @@
 | Empresa LAB — entra, abre todas as abas, reabre logado | 2-padrao: ❌ Assertion is false: "Painel" is visible |
 | Empresa — login vazio e senha errada | 1-compacto: ✅ · 2-padrao: ✅ · 3-tela-grande: ✅ · 4-rede-instavel: ✅ · 5-falhas: ✅ |
 | Falhas — app sem nenhuma permissão | 5-falhas: ✅ |
-| Falhas — minimizar, reabrir, girar, voltar e toques rápidos | 5-falhas: ✅ |
+| Falhas — minimizar, reabrir, girar, voltar e toques rápidos | 5-falhas: ❌ maestro.android.DeviceServerDiedException: Device server died during 'inputText' on emulator-5554 (120026ms since last byte, connection age 188898ms): StatusRuntimeException: DEADLINE_EXCEEDED: deadline exceeded after 11 |
 | Família — código de convite inválido | 1-compacto: ✅ · 2-padrao: ✅ · 3-tela-grande: ✅ |
 | Funcionário — login vazio e inválido | 1-compacto: ✅ · 2-padrao: ✅ · 3-tela-grande: ✅ · 4-rede-instavel: ✅ · 5-falhas: ✅ |
 | Início — 5 opções de acesso | 1-compacto: ✅ · 2-padrao: ✅ · 3-tela-grande: ✅ · 4-rede-instavel: ✅ · 5-falhas: ✅ |
