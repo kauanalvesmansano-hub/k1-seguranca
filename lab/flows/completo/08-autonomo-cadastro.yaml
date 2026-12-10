@@ -1,12 +1,13 @@
 appId: com.k1.seguranca
-name: "Vigilante individual — validações do cadastro"
+name: "Vigilante individual — EM BREVE (janela padrão)"
 tags: [completo, cadastro]
 ---
 - runFlow: ../comum/abrir.yaml
 - scrollUntilVisible:
-    element: "SOU VIGILANTE · PLANO INDIVIDUAL"
+    element: "VIGILANTE INDIVIDUAL · EM BREVE"
     direction: DOWN
-- tapOn: "SOU VIGILANTE · PLANO INDIVIDUAL"
+- tapOn: "VIGILANTE INDIVIDUAL · EM BREVE"
 - runFlow:
     file: ../comum/ver.yaml
-    env: { TEXTO: ".*30 DIAS GRÁTIS.*" }
+    env: { TEXTO: ".*Estamos preparando novidades.*" }
+- tapOn: "Entendi"

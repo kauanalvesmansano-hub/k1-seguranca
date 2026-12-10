@@ -6,5 +6,5 @@ tags: [rapido, telas]
 - scrollUntilVisible: { element: "SOU FUNCIONÁRIO", direction: DOWN }
 - scrollUntilVisible: { element: "SOU EMPRESA", direction: DOWN }
 - scrollUntilVisible: { element: "PESSOAL / FAMÍLIA", direction: DOWN }
-- scrollUntilVisible: { element: "SOU VIGILANTE · PLANO INDIVIDUAL", direction: DOWN }
+- scrollUntilVisible: { element: "VIGILANTE INDIVIDUAL · EM BREVE", direction: DOWN }
 - scrollUntilVisible: { element: "SOU CONTATO DE EMERGÊNCIA", direction: DOWN }
