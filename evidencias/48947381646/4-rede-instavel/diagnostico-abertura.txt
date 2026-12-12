@@ -1,0 +1,42 @@
+--- 10s
+  mCurrentFocus=Window{99e60dd u0 com.k1.seguranca/com.k1.seguranca.MainActivity}
+  mFocusedApp=ActivityRecord{c6eb8c1 u0 com.k1.seguranca/.MainActivity} t14}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"
+text=""
+text="VIGILANTE INDIVIDUAL · EM BREVE"
+text=""
+text="SOU CONTATO DE EMERGÊNCIA"
+--- 30s
+  mCurrentFocus=Window{99e60dd u0 com.k1.seguranca/com.k1.seguranca.MainActivity}
+  mFocusedApp=ActivityRecord{c6eb8c1 u0 com.k1.seguranca/.MainActivity} t14}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"
+text=""
+text="VIGILANTE INDIVIDUAL · EM BREVE"
+text=""
+text="SOU CONTATO DE EMERGÊNCIA"
+--- 60s
+  mCurrentFocus=Window{99e60dd u0 com.k1.seguranca/com.k1.seguranca.MainActivity}
+  mFocusedApp=ActivityRecord{c6eb8c1 u0 com.k1.seguranca/.MainActivity} t14}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"
+text=""
+text="VIGILANTE INDIVIDUAL · EM BREVE"
+text=""
+text="SOU CONTATO DE EMERGÊNCIA"
