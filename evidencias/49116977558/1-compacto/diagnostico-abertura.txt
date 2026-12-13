@@ -1,0 +1,30 @@
+--- 10s
+  mCurrentFocus=Window{1775c5 u0 com.k1.seguranca/com.k1.seguranca.MainActivity}
+  mFocusedApp=AppWindowToken{11c1eae token=Token{c777b29 ActivityRecord{44ae0b0 u0 com.k1.seguranca/.MainActivity t15}}}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"
+--- 30s
+  mCurrentFocus=Window{1775c5 u0 com.k1.seguranca/com.k1.seguranca.MainActivity}
+  mFocusedApp=AppWindowToken{11c1eae token=Token{c777b29 ActivityRecord{44ae0b0 u0 com.k1.seguranca/.MainActivity t15}}}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"
+--- 60s
+  mCurrentFocus=Window{1775c5 u0 com.k1.seguranca/com.k1.seguranca.MainActivity}
+  mFocusedApp=AppWindowToken{11c1eae token=Token{c777b29 ActivityRecord{44ae0b0 u0 com.k1.seguranca/.MainActivity t15}}}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"

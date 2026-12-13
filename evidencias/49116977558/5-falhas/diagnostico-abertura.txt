@@ -1,0 +1,42 @@
+--- 10s
+  mCurrentFocus=Window{13221e0 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{7773ce0 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t11}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"
+text=""
+text="VIGILANTE INDIVIDUAL · EM BREVE"
+text=""
+text="SOU CONTATO DE EMERGÊNCIA"
+--- 30s
+  mCurrentFocus=Window{13221e0 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{7773ce0 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t11}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"
+text=""
+text="VIGILANTE INDIVIDUAL · EM BREVE"
+text=""
+text="SOU CONTATO DE EMERGÊNCIA"
+--- 60s
+  mCurrentFocus=Window{13221e0 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{7773ce0 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t11}
+text="COMO VOCÊ VAI ACESSAR?"
+text=""
+text="SOU FUNCIONÁRIO"
+text=""
+text="SOU EMPRESA"
+text=""
+text="PESSOAL / FAMÍLIA"
+text=""
+text="VIGILANTE INDIVIDUAL · EM BREVE"
+text=""
+text="SOU CONTATO DE EMERGÊNCIA"

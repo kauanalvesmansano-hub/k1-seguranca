@@ -1,9 +1,9 @@
 # K1 LAB — relatório
 
-- Quando: 12/12/2026 07:54 UTC
-- APK testado: **teste-110**
+- Quando: 13/12/2026 14:09 UTC
+- APK testado: **teste-111**
 - Modo: completo
-- Execução: https://github.com/kauanalvesmansano-hub/k1-seguranca/actions/runs/48947381646
+- Execução: https://github.com/kauanalvesmansano-hub/k1-seguranca/actions/runs/49116977558
 
 **Celulares usados: 5 · testes: 38 · passaram: 37 · falharam: 1 · crashes: 0**
 
